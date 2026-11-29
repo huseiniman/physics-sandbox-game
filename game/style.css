@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #22303f; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #fff; }
+#app { display: flex; flex-direction: column; height: 100vh; }
+#topbar { display: flex; align-items: center; gap: 12px; padding: 8px 14px; background: #1b2836; border-bottom: 2px solid #31465c; flex-wrap: wrap; }
+.brand { font-size: 22px; font-weight: 800; letter-spacing: 1px; color: #ffd23e; }
+#tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab { background: #2c3e52; color: #dfe9f2; border: 1px solid #46607c; border-radius: 8px; padding: 7px 12px; font-size: 14px; cursor: pointer; }
+.tab:hover { background: #3a526c; }
+.tab.active { background: #ffd23e; color: #22303f; font-weight: 700; border-color: #ffd23e; }
+#hud { margin-left: auto; display: flex; gap: 16px; font-size: 15px; font-weight: 600; }
+.tbtn { background: #2c3e52; color: #fff; border: 1px solid #46607c; border-radius: 8px; width: 36px; height: 36px; font-size: 17px; cursor: pointer; }
+.tbtn:hover { background: #3a526c; }
+#toolbar { display: flex; gap: 6px; padding: 8px 14px; background: #243447; flex-wrap: wrap; align-items: center; }
+.tool { background: #31465c; color: #fff; border: 1px solid #4d6a88; border-radius: 8px; padding: 8px 12px; font-size: 14px; cursor: pointer; }
+.tool:hover { background: #41597a; }
+.tool.active { background: #ffd23e; color: #22303f; font-weight: 700; border-color: #ffd23e; }
+.tool.action { background: #3b2d5c; }
+.tool.action.active { background: #9b7ede; color: #fff; }
+.mat-label { margin-left: 8px; font-size: 14px; color: #bcd; }
+#material { background: #31465c; color: #fff; border: 1px solid #4d6a88; border-radius: 8px; padding: 7px; font-size: 14px; }
+.grav { display: flex; align-items: center; gap: 8px; margin-left: auto; font-size: 14px; }
+.grav input { width: 140px; }
+#canvas-wrap { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; min-height: 0; padding: 8px; }
+canvas#game { max-width: 100%; max-height: 100%; width: auto; height: auto; aspect-ratio: 1280 / 720; background: #7ec8f7; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.45); cursor: crosshair; touch-action: none; }
+#banner { position: absolute; top: 18px; left: 50%; transform: translateX(-50%); background: rgba(20,32,44,0.94); border: 2px solid #ffd23e; border-radius: 12px; padding: 14px 22px; text-align: center; z-index: 5; }
+#banner h2 { color: #ffd23e; margin-bottom: 6px; }
+#banner p { margin: 4px 0; }
+#banner-next { margin-top: 8px; background: #ffd23e; color: #22303f; border: none; border-radius: 8px; padding: 8px 16px; font-size: 15px; font-weight: 700; cursor: pointer; }
+.hidden { display: none !important; }
+#help { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.55); z-index: 10; }
+.help-card { background: #1b2836; border: 2px solid #ffd23e; border-radius: 14px; padding: 24px 28px; max-width: 560px; }
+.help-card h2 { color: #ffd23e; margin-bottom: 10px; }
+.help-card p, .help-card li { font-size: 15px; line-height: 1.55; margin: 6px 0; }
+.help-card ul { padding-left: 20px; }
+#help-close { margin-top: 12px; background: #ffd23e; color: #22303f; border: none; border-radius: 8px; padding: 10px 20px; font-size: 15px; font-weight: 700; cursor: pointer; }
